@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="354" viewBox="0 0 780 354" role="img" aria-labelledby="title desc">
+  <title id="title">DVD-1 + .deb · /etc + /srv</title>
+  <desc id="desc">Two independent recovery inputs feed the replacement mini PC. Debian DVD-1 and matching packages rebuild its operating system. Saved configuration and data restore its two services.</desc>
+  <rect x="1" y="1" width="778" height="352" rx="18" fill="#ecf2ee"/>
+  <g stroke="#799589" stroke-width="2" fill="#fffdf7">
+    <rect x="24" y="24" width="310" height="140" rx="14"/>
+    <rect x="24" y="192" width="310" height="140" rx="14"/>
+    <rect x="460" y="88" width="294" height="184" rx="16"/>
+  </g>
+  <g fill="none" stroke="#235246" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="74" cy="93" r="31" fill="#d2e6d9"/><circle cx="74" cy="93" r="8" fill="#fffdf7"/>
+    <path d="M75 69q13 1 19 14"/>
+    <rect x="48" y="237" width="56" height="52" rx="8" fill="#d2e6d9"/>
+    <path d="M60 252h31m-31 16h6"/>
+    <path d="M339 94h46v85h66m-112 83h46v-83m52-12 15 12-15 12"/>
+    <rect x="560" y="109" width="90" height="44" rx="6" fill="#d2e6d9"/><path d="M576 131h31m18 0h5"/>
+  </g>
+  <g font-family="sans-serif" fill="#173a32" font-size="28">
+    <text x="127" y="82" font-weight="bold">DVD-1</text><text x="127" y="123">amd64 + .deb</text>
+    <text x="127" y="252" font-weight="bold">/etc</text><text x="127" y="292">/srv</text>
+    <g text-anchor="middle"><text x="607" y="195" font-weight="bold">shelf</text><text x="607" y="238">Kiwix + SMB</text></g>
+  </g>
+</svg>

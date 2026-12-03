@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="238" viewBox="0 0 780 238" role="img" aria-labelledby="title desc">
+  <title id="title">Kolibri · LAN</title>
+  <desc id="desc">Illustrative network. A host running Kolibri and learner devices share a local router. Only its internet uplink is disconnected.</desc>
+  <rect width="780" height="238" rx="12" fill="#edf3ee"/>
+  <g stroke="#30483d" stroke-width="3" stroke-linejoin="round" fill="#fffdf7">
+    <circle cx="389" cy="36" r="22"/>
+    <path d="M369 28h40m-40 15h40m-20-29c-13 12-13 32 0 44 14-13 14-32 0-44z" fill="none"/>
+    <rect x="52" y="93" width="123" height="82" rx="7"/>
+    <path d="M110 175v12m-27 0h62" fill="none" stroke-width="4"/>
+    <path d="M65 108h28v48H65zm28 0h22v48H93z" fill="#c6dccb"/>
+    <path d="m116 113 15-6 18 42-15 6z" fill="#f3c76e"/>
+    <rect x="339" y="132" width="101" height="31" rx="8" fill="#c6dccb"/>
+    <path d="m353 132-8-27m81 27 9-27"/>
+    <circle cx="356" cy="147" r="3" fill="#30483d" stroke="none"/>
+    <rect x="616" y="87" width="91" height="67" rx="5"/>
+    <path d="M605 155h108l8 9H596z" fill="#c6dccb"/>
+    <rect x="695" y="139" width="34" height="52" rx="5"/>
+    <path d="M706 182h12" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#587566" stroke-width="4">
+    <path d="M175 146h164m101 0h153"/>
+    <path d="M389 61v14m0 22v35" stroke-dasharray="5 5"/>
+  </g>
+  <path d="m382 77 14 15m0-15-14 15" stroke="#86451c" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#203c30" font-family="sans-serif" font-size="23" text-anchor="middle">
+    <text x="465" y="44">Internet</text>
+    <text x="113" y="218" font-weight="bold">Kolibri</text>
+    <text x="389" y="218" font-weight="bold">LAN</text>
+    <text x="658" y="218" font-weight="bold">Browser</text>
+  </g>
+</svg>

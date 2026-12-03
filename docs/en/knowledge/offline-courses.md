@@ -1,0 +1,44 @@
+# Study a course offline
+
+[Project home](../../../README.md) · [Italiano](../../it/knowledge/offline-courses.md) · [Offline books](offline-library.md)
+
+For a week of independent study, you can carry an MIT OpenCourseWare course on a drive and open it on a computer. For a class sharing a set of lessons, a computer running Kolibri can serve the same material to several browsers over a local network. In either case, pick one lesson and follow it all the way through before counting on the rest.
+
+[Take an MIT course with you](#take-an-mit-course-with-you) · [Share lessons with Kolibri](#share-lessons-with-kolibri) · [Recover a Kolibri classroom](#recover-a-kolibri-classroom)
+
+## Take an MIT course with you
+
+1. Open the **Download** page for *18.01SC Single Variable Calculus*, Fall 2010. If you only need one problem sheet, save its PDF from the resource list. For the course sequence and its navigation, choose **Download course** and save the ZIP. Leave room for both the ZIP and the extracted files. [MIT course downloads](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/)
+2. Extract the whole ZIP into a dedicated folder on a computer. Open `index.html` inside that folder with a browser, then navigate to your unit. The PDFs and other course files are under `static_resources`. Keep that directory in place when moving the course. MIT recommends a computer for the package because local navigation may fail on mobile devices. For a phone or tablet, try opening the individual PDFs you need in a local reader.
+3. **Save the media for that unit separately.** MIT excludes audio and video from this course ZIP and offers individual media downloads on the same page. For example, find *Failure of L’Hospital’s Rule* and use the video download link beside the title. Keep the saved MP4 in a folder named for the unit and open it directly in a media player. Follow any assigned external reading while connected and check whether its publisher offers an offline copy you may use. [Calculus resources and video downloads](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/download/) · [OCW guide to course materials](https://ocw.mit.edu/pages/get-started/)
+4. Close the online course, disconnect from the internet and reopen the extracted `index.html`. Find one problem set through the course navigation and open it. Play a section in the middle of the saved video. If a browser link still tries to stream, open the local MP4 instead. If the problem sheet link fails, look in `static_resources` and check that you extracted the entire ZIP.
+
+For recovery, store the original course ZIP, the separate media and a short list matching each file to its lesson on another drive. On a replacement computer, extract the backup to a fresh folder and repeat step 4 with a local browser, PDF reader and media player. Have compatible installers and dependencies available if the replacement lacks any of them.
+
+OCW generally licenses its material under **CC BY-NC-SA 4.0**. Keep the course title, instructor credits, source and license with material you share. Identify edits, use it noncommercially and share adaptations under the same license. Check notices on individual resources and the terms of external readings or media. [MIT OpenCourseWare terms](https://ocw.mit.edu/pages/privacy-and-terms-of-use/)
+
+## Share lessons with Kolibri
+
+The computer running Kolibri stores the lessons. Learners can join the same local network and open them in a browser on a laptop, tablet or phone. The classroom can lose its internet connection and keep teaching as long as that computer and the local network keep running. [Access from learner devices](https://kolibri.readthedocs.io/en/latest/access/access_lan.html)
+
+![The Kolibri computer and learners’ browsers share a local network. The router’s internet link can be disconnected while the local connections stay active.](../../../assets/diagrams/kolibri/local-network.svg)
+
+*Illustrative classroom network. Keep the local Wi-Fi or Ethernet connection active during the test.*
+
+1. **Prepare the host.** One documented route for a classroom is a Windows computer. Save the official Windows installer, run it and accept the bundled Python installation when prompted. Kolibri normally opens in the host’s browser at `http://127.0.0.1:8080`. In initial setup, choose **Group learning**, then **Full device**. For a new classroom, create a learning facility and keep its administrator credentials. If the school already has a facility, use the facility import option to retain its identity. [Downloads by platform](https://learningequality.org/kolibri/download/) · [Windows installation](https://kolibri.readthedocs.io/en/latest/install/windows.html) · [Initial setup](https://kolibri.readthedocs.io/en/latest/install/initial_setup.html)
+2. **Load one lesson while online.** As an administrator, open **Device → Channels → Import**, choose **Kolibri Studio**, then select a public channel in the teaching language. Browse the topic tree, select the resources for one lesson and check their combined size. Start the import and wait for it to finish in the task manager. Open an imported resource from the library. Each provider sets its own content license. Read the attribution below the resource before copying or adapting it. [Channel management](https://kolibri.readthedocs.io/en/latest/manage/resources.html) · [Learning Equality’s content terms](https://learningequality.org/kolibri/download/)
+3. **Connect a learner.** On the host, find the server’s local network URL under **Device → Info**. Join the same network on a second device and enter that URL, including its port, in the browser. The address starting with `127.0.0.1` always refers to the device you type it on. Use the host’s network address on the learner’s device. [Find and use the server address](https://kolibri.readthedocs.io/en/latest/access/access_lan.html)
+4. **Try the classroom without internet.** Disconnect only the router’s internet uplink and turn off mobile data on the learner’s device. Leave the router, local Wi-Fi and host running. Sign in as a learner and open a resource you have never viewed. If progress matters, complete an imported exercise, sign out, then sign back in and check the result. If the site is unreachable, check the host, network address and port first. If the library opens but a lesson is missing, check the selected channel resources and the import task on the host.
+
+Learning Equality also offers Debian/Ubuntu packages and a Raspberry Pi route. For Linux, prepare any missing system dependencies for the target machine while online. The portable Python package needs a compatible Python runtime already installed. Learning Equality describes the stand-alone Mac app as intended for personal use. For a classroom, choose a documented server installation. Learners using a browser on the local network do not need a Kolibri installer. [Platform downloads and requirements](https://learningequality.org/kolibri/download/)
+
+## Recover a Kolibri classroom
+
+| What you need back | What to keep and how to use it |
+| --- | --- |
+| Lessons on another host | On the prepared host, open **Device → Channels → Options → Export channels** and select the channels and destination drive. To export selected resources, use **Manage** on the channel. Wait for completion. Keep the exported `KOLIBRI_DATA` folder at the root of the drive. On the destination, install Kolibri and choose **Device → Channels → Import → Attached drive or memory card**. Select the drive, channel and resources. Keep the installer and its dependencies alongside the export. [Export and import channels](https://kolibri.readthedocs.io/en/latest/manage/resources.html) |
+| Accounts, classes and learner progress | These belong to the **facility**. While the original host is available, import its facility onto a second trusted Kolibri device and sync facility data over the local network. Repeat after new work you need to preserve. Keep this copy under the same access controls as the original and keep the channel export separately. [Facility setup](https://kolibri.readthedocs.io/en/latest/install/initial_setup.html) · [Facility data and sync](https://kolibri.readthedocs.io/en/latest/manage/data.html) |
+
+To check classroom recovery, take the original host offline. Connect a learner to the second host’s own network address, open a reimported lesson and ask a learner to sign in and find an exercise they completed before the last sync. A successful lesson import establishes that the teaching material is available. The account check establishes which learning records survived the last sync.
+
+*Based on official sources reviewed 1 December 2026. The project did not independently download a course, install Kolibri, test a classroom or perform a recovery. The checks above are for the reader to perform.*

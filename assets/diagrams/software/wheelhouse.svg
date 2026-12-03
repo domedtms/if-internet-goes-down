@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="310" viewBox="0 0 780 310" role="img" aria-labelledby="title desc">
+  <title id="title">requirements.lock → wheels/</title>
+  <desc id="desc">The pinned Markdown parser depends on mdurl. Each pin corresponds to one verified wheel, so both files travel with the lock.</desc>
+  <rect width="780" height="310" rx="14" fill="#edf3ee"/>
+  <g fill="#203c30" font-family="monospace" font-size="28" font-weight="bold">
+    <text x="34" y="52">requirements.lock</text>
+    <text x="477" y="52">wheels/</text>
+  </g>
+  <g fill="#fffdf7" stroke="#799589" stroke-width="2">
+    <rect x="30" y="76" width="328" height="75" rx="10"/>
+    <rect x="64" y="201" width="294" height="75" rx="10"/>
+  </g>
+  <g fill="none" stroke="#365e49" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 152v37h40v9m-8-8 8 8 8-8"/>
+    <path d="M363 113h97m-12-10 12 10-12 10 M363 238h97m-12-10 12 10-12 10"/>
+  </g>
+  <g fill="#fbe7b4" stroke="#76502e" stroke-width="2">
+    <path d="M477 76h247l24 23v52H477z M724 76v23h24"/>
+    <path d="M477 201h247l24 23v52H477z M724 201v23h24"/>
+  </g>
+  <g fill="#203c30" font-family="monospace" font-size="25">
+    <text x="45" y="122">markdown-it-py 4.3.0</text>
+    <text x="80" y="247">mdurl 0.1.2</text>
+    <text x="491" y="122">markdown_it….whl</text>
+    <text x="491" y="247">mdurl….whl</text>
+  </g>
+</svg>

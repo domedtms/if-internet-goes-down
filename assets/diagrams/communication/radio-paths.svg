@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="312" viewBox="0 0 780 312" role="img" aria-labelledby="title desc">
+  <title id="title">LoRa · A → B · A → R → B</title>
+  <desc id="desc">The top row shows one radio hop from A to B. The alternative below needs two radio links and a third node R configured to rebroadcast. The drawing does not predict coverage.</desc>
+  <rect x="1" y="1" width="778" height="310" rx="18" fill="#ecf2ee"/>
+  <g fill="#fffdf7" stroke="#799589" stroke-width="2">
+    <rect x="26" y="18" width="728" height="128" rx="14"/>
+    <rect x="26" y="166" width="728" height="128" rx="14"/>
+  </g>
+  <g fill="none" stroke="#235246" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M153 98h469m-14-12 16 12-16 12"/>
+    <path d="M153 246h179m-14-12 16 12-16 12"/>
+    <path d="M449 246h173m-14-12 16 12-16 12"/>
+  </g>
+  <g fill="#d2e6d9" stroke="#235246" stroke-width="3">
+    <rect x="73" y="62" width="68" height="65" rx="12"/><rect x="639" y="62" width="68" height="65" rx="12"/>
+    <rect x="73" y="210" width="68" height="65" rx="12"/><rect x="639" y="210" width="68" height="65" rx="12"/>
+    <rect x="356" y="210" width="68" height="65" rx="12" fill="#f3dfc5" stroke="#83513d"/>
+  </g>
+  <g fill="#173a32" text-anchor="middle" font-family="sans-serif" font-weight="bold">
+    <g font-size="32">
+      <text x="107" y="105">A</text><text x="673" y="105">B</text>
+      <text x="107" y="253">A</text><text x="390" y="253" fill="#70422e">R</text><text x="673" y="253">B</text>
+    </g>
+    <g font-size="27">
+      <text x="390" y="77">LoRa</text><text x="245" y="225">LoRa</text><text x="536" y="225">LoRa</text>
+    </g>
+  </g>
+</svg>

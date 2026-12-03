@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="300" viewBox="0 0 780 300" role="img" aria-labelledby="title desc">
+  <title id="title">shelf · SSD / HDD A / HDD B</title>
+  <desc id="desc">The working SSD and detached drive A are in the workshop. Drive B lives in a separate building. Each drive receives a backup during its own visit.</desc>
+  <rect x="1" y="1" width="778" height="298" rx="18" fill="#ecf2ee"/>
+  <g stroke="#456b5e" stroke-width="4" stroke-linejoin="round" fill="#fffdf7">
+    <path d="M25 92 213 28l188 64v180H25Z"/>
+    <path d="m465 92 145-64 145 64v180H465Z"/>
+  </g>
+  <g stroke="#235246" stroke-width="4" fill="#d2e6d9">
+    <rect x="53" y="130" width="138" height="51" rx="8"/>
+    <path d="M70 154h47m44 0h8" stroke-linecap="round"/>
+    <rect x="269" y="118" width="72" height="77" rx="10"/>
+    <circle cx="305" cy="147" r="13"/><path d="M288 178h34"/>
+    <rect x="574" y="118" width="72" height="77" rx="10"/>
+    <circle cx="610" cy="147" r="13"/><path d="M593 178h34"/>
+  </g>
+  <g font-family="sans-serif" fill="#173a32" text-anchor="middle" font-size="30">
+    <text x="121" y="111" font-weight="bold">shelf</text>
+    <text x="121" y="242">SSD</text>
+    <text x="305" y="242" font-weight="bold">HDD A</text>
+    <text x="610" y="242" font-weight="bold">HDD B</text>
+  </g>
+</svg>

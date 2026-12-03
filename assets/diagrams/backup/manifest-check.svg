@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="268" viewBox="0 0 780 268" role="img" aria-labelledby="title desc">
+  <title id="title">SHA-256 · 1 / 2</title>
+  <desc id="desc">Two passes against the same manifest. Both files match in pass one. In pass two the parts list differs and the bench note has no file to read.</desc>
+  <rect x="1" y="1" width="778" height="266" rx="18" fill="#ecf2ee"/>
+  <rect x="22" y="20" width="736" height="228" rx="12" fill="#fffdf7" stroke="#799589" stroke-width="2"/>
+  <path d="M23 91h734M23 169h734M377 20v228M560 20v228" fill="none" stroke="#799589" stroke-width="2"/>
+  <g font-family="sans-serif" fill="#173a32" font-size="32">
+    <g font-weight="bold"><text x="48" y="68">SHA-256</text><text x="469" y="68" text-anchor="middle">1</text><text x="660" y="68" text-anchor="middle">2</text></g>
+    <text x="48" y="142">parts-check.txt</text>
+    <text x="48" y="219">bench note.txt</text>
+  </g>
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m449 130 13 13 27-29m-40 93 13 13 27-29" stroke="#235246"/>
+    <path d="m644 143 32-28m-31 6h30m-30 15h30" stroke="#8c471b"/>
+    <rect x="634" y="188" width="52" height="35" rx="4" stroke="#695b4d" stroke-width="3" stroke-dasharray="6 6"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="218" viewBox="0 0 780 218" role="img" aria-labelledby="title desc">
+  <title id="title">GPX · wpt / rte / trk</title>
+  <desc id="desc">An isolated waypoint, three ordered route points joined by dashed guides, and a track with a bend preserved by intermediate points. The examples are illustrative.</desc>
+  <rect width="780" height="218" rx="12" fill="#edf3ee"/>
+  <path d="M260 20v178m260-178v178" stroke="#a8bfaf" stroke-width="2"/>
+  <g stroke="#30483d" stroke-width="3">
+    <path d="M130 112V50l49 9-9 13 9 10-49-9" fill="#f3c76e" stroke-linejoin="round"/>
+    <circle cx="130" cy="116" r="7" fill="#fffdf7"/>
+  </g>
+  <path d="m291 123 99-65 99 65" fill="none" stroke="#76502e" stroke-width="4" stroke-dasharray="7 7"/>
+  <g fill="#fffdf7" stroke="#76502e" stroke-width="3">
+    <circle cx="291" cy="123" r="14"/><circle cx="390" cy="58" r="14"/><circle cx="489" cy="123" r="14"/>
+  </g>
+  <g fill="#50351c" font-family="sans-serif" font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="291" y="129">1</text><text x="390" y="64">2</text><text x="489" y="129">3</text>
+  </g>
+  <path d="m551 123 26-11 20-29 28-14 25-11 20 24-7 19 23 14 29-8 34 16" fill="none" stroke="#24583d" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="#fffdf7" stroke="#24583d" stroke-width="3">
+    <circle cx="551" cy="123" r="6"/><circle cx="577" cy="112" r="4"/><circle cx="597" cy="83" r="4"/>
+    <circle cx="625" cy="69" r="4"/><circle cx="650" cy="58" r="4"/><circle cx="670" cy="82" r="4"/>
+    <circle cx="663" cy="101" r="4"/><circle cx="686" cy="115" r="4"/><circle cx="715" cy="107" r="4"/><circle cx="749" cy="123" r="6"/>
+  </g>
+  <g fill="#203c30" font-family="monospace" font-size="27" font-weight="bold" text-anchor="middle">
+    <text x="130" y="184">wpt</text><text x="390" y="184">rte</text><text x="650" y="184">trk</text>
+  </g>
+</svg>

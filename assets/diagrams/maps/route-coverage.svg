@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="232" viewBox="0 0 780 232" role="img" aria-labelledby="title desc">
+  <title id="title">A → B · I, II, III</title>
+  <desc id="desc">Illustrative route across three regional downloads. The solid journey and the dashed detour both require coverage of the middle region.</desc>
+  <rect width="780" height="232" rx="12" fill="#edf3ee"/>
+  <rect x="20" y="16" width="740" height="200" rx="8" fill="#fffdf7" stroke="#587566" stroke-width="2"/>
+  <path d="M259 17h249l-15 62 25 46-18 90H248l21-58-24-54z" fill="#dae8dc"/>
+  <g fill="none" stroke="#587566" stroke-width="2">
+    <path d="m259 17-14 86 24 54-21 58m260-198-15 62 25 46-18 90"/>
+  </g>
+  <g fill="#203c30" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    <text x="146" y="51">I</text>
+    <text x="382" y="51">II</text>
+    <text x="628" y="51">III</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m87 153 94-47 77 17 74-43 80 37 96-3 83 21 99-53" stroke="#24583d" stroke-width="8"/>
+    <path d="m181 106 54 65 80-8 52 21 103-24 47 16 74-41" stroke="#834b24" stroke-width="5" stroke-dasharray="9 10"/>
+  </g>
+  <g fill="#fffdf7" stroke="#203c30" stroke-width="4">
+    <circle cx="87" cy="153" r="13"/>
+    <rect x="678" y="70" width="24" height="24" rx="3"/>
+  </g>
+  <g fill="#203c30" font-family="sans-serif" font-size="25" font-weight="bold" text-anchor="middle">
+    <text x="87" y="195">A</text>
+    <text x="690" y="55">B</text>
+  </g>
+</svg>

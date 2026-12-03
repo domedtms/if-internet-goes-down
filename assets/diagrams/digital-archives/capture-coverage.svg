@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="282" viewBox="0 0 780 282" role="img" aria-labelledby="title desc">
+  <title id="title">HTML · WACZ</title>
+  <desc id="desc">Illustrative capture. A is the shelf, B the part and C an unvisited page. The saved HTML contains B. The WACZ includes A, B and the path between them. A dash marks an absent page.</desc>
+  <rect width="780" height="282" rx="18" fill="#ecf2ee"/>
+  <g font-family="sans-serif" fill="#173a32">
+    <g font-size="32" font-weight="bold" text-anchor="middle">
+      <text x="310" y="46">A</text><text x="478" y="46">B</text><text x="646" y="46">C</text>
+    </g>
+    <g fill="#fffdf7" stroke="#799589" stroke-width="2">
+      <rect x="22" y="62" width="736" height="86" rx="12"/>
+      <rect x="22" y="167" width="736" height="86" rx="12"/>
+    </g>
+    <g font-family="monospace" font-size="38" font-weight="bold">
+      <text x="48" y="119">HTML</text><text x="48" y="224">WACZ</text>
+    </g>
+  </g>
+  <g fill="#d2e6d9" stroke="#235246" stroke-width="3" stroke-linejoin="round">
+    <path d="M458 81h27l13 13v36h-40z M485 81v13h13"/>
+    <path d="M290 186h27l13 13v36h-40z M317 186v13h13"/>
+    <path d="M458 186h27l13 13v36h-40z M485 186v13h13"/>
+  </g>
+  <g fill="none" stroke="#235246" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M467 109h17m-17 9h12m-180 94h17m-17 9h12m156-9h17m-17 9h12"/>
+    <path d="M346 211h94m-13-11 13 11-13 11"/>
+  </g>
+  <path d="M295 105h30m306 0h30m-30 106h30" fill="none" stroke="#667b74" stroke-width="5" stroke-linecap="round"/>
+</svg>

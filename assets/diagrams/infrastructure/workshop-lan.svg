@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" role="img" aria-labelledby="title desc">
+  <title id="title">LAN · 192.168.50.0/24</title>
+  <desc id="desc">The client reaches shelf through the powered router. The WAN branch is disconnected. Example IPv4 addresses.</desc>
+  <rect x="1" y="1" width="778" height="328" rx="18" fill="#ecf2ee"/>
+  <rect x="20" y="105" width="740" height="206" rx="18" fill="#fffdf7" stroke="#799589" stroke-width="2"/>
+  <g fill="none" stroke="#86503b" stroke-linecap="round" stroke-width="5">
+    <path d="M390 49v14m0 36v40" stroke-dasharray="6 8"/>
+    <path d="m379 81 22-16m-22 28 22-16"/>
+  </g>
+  <g stroke="#235246" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M165 191h158" fill="none" stroke-dasharray="4 10"/>
+    <path d="M455 191h145" fill="none"/>
+    <rect x="98" y="149" width="54" height="77" rx="8" fill="#d2e6d9"/>
+    <path d="M117 216h16" fill="none"/>
+    <path d="M342 179v-33m96 33v-33" fill="none"/>
+    <rect x="330" y="178" width="120" height="34" rx="7" fill="#d2e6d9"/>
+    <path d="M347 195h7m12 0h7" fill="none"/>
+    <rect x="607" y="161" width="98" height="58" rx="7" fill="#d2e6d9"/>
+    <path d="M624 180h46m-46 17h27" fill="none"/>
+  </g>
+  <g font-family="sans-serif" fill="#173a32" text-anchor="middle" font-size="26">
+    <text x="390" y="37" fill="#70422e" font-weight="bold">WAN</text>
+    <text x="245" y="173">Wi-Fi</text><text x="525" y="173">Ethernet</text>
+    <g font-weight="bold"><text x="125" y="259">Client</text><text x="390" y="259">Router / AP</text><text x="655" y="259">shelf</text></g>
+    <text x="125" y="292">192.168.50.101</text><text x="390" y="292">192.168.50.1</text><text x="655" y="292">192.168.50.10</text>
+  </g>
+</svg>

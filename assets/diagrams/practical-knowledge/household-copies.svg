@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="360" viewBox="0 0 780 360" role="img" aria-labelledby="title desc">
+  <title id="title">Public leaflet and private plan / Pieghevole pubblico e piano privato</title>
+  <desc id="desc">The public document can be recovered from its publisher's URL. The completed private plan branches to a protected backup and an accessible paper copy.</desc>
+  <rect width="780" height="360" rx="14" fill="#edf3ee"/>
+  <rect x="20" y="20" width="740" height="98" rx="12" fill="#fffdf7" stroke="#799589" stroke-width="2"/>
+  <rect x="20" y="135" width="740" height="205" rx="12" fill="#fff7e2" stroke="#8a6c3e" stroke-width="2"/>
+  <g stroke="#365e49" stroke-width="3.5" fill="none" stroke-linejoin="round">
+    <circle cx="66" cy="69" r="22"/><ellipse cx="66" cy="69" rx="10" ry="22"/><path d="M45 62h42m-42 14h42"/>
+    <path d="M400 69h72m-11-9 11 9-11 9"/>
+    <path d="M505 45h28l12 12v36h-40z M533 45v13h12"/>
+  </g>
+  <g stroke="#76502e" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="47" y="166" width="36" height="28" rx="5"/><path d="M54 166v-8a11 11 0 0 1 22 0v8"/>
+    <path d="M333 257h66v-44h66m-11-9 11 9-11 9 M399 257v46h66m-11-9 11 9-11 9"/>
+    <rect x="493" y="195" width="52" height="34" rx="6"/><path d="M503 219h8m12 0h11"/>
+    <path d="M501 283h29l12 12v26h-41z M530 283v12h12 M508 303h22m-22 8h17"/>
+  </g>
+  <g font-family="sans-serif" font-size="27" fill="#203c30">
+    <text x="106" y="61" font-weight="bold">URL</text>
+    <text x="106" y="94">Fonte / Source</text>
+    <text x="565" y="79" font-family="monospace">leaflet.pdf</text>
+    <text x="105" y="186" font-weight="bold">Privato / Private</text>
+    <text x="105" y="268" font-family="monospace">plan.pdf</text>
+    <text x="565" y="224">Backup</text>
+    <text x="565" y="313">Carta / Paper</text>
+  </g>
+</svg>

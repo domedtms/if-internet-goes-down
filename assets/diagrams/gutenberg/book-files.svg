@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="210" viewBox="0 0 780 210" role="img" aria-labelledby="title desc">
+  <title id="title">EPUB · HTML (ZIP)</title>
+  <desc id="desc">Illustrative comparison. An EPUB is a single transferable file. Extract an illustrated HTML ZIP and keep the page and its images together.</desc>
+  <rect width="780" height="210" rx="12" fill="#edf3ee"/>
+  <path d="M253 19v172" stroke="#b3c9b9" stroke-width="2"/>
+  <g stroke="#30483d" stroke-width="3" stroke-linejoin="round" fill="#fffdf7">
+    <path d="M87 31h52l22 22v82H87z M139 31v22h22"/>
+    <path d="M101 76q12-4 23 3 12-7 23-3v26q-11-3-23 4-11-7-23-4z M124 79v27" fill="#c6dccb"/>
+    <path d="M297 41h46l21 21v73h-67z M343 41v21h21"/>
+    <path d="M314 43v49" stroke-dasharray="4 3"/>
+    <rect x="308" y="93" width="12" height="16" rx="3"/>
+  </g>
+  <path d="M386 89h43m-10-10 10 10-10 10" fill="none" stroke="#587566" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M457 141V44h79l14 14h179v83z" fill="#c6dccb" stroke="#30483d" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#fffdf7" stroke="#30483d" stroke-width="2.5">
+    <rect x="482" y="71" width="86" height="56" rx="4"/>
+    <rect x="609" y="71" width="86" height="56" rx="4"/>
+    <path d="m502 90-9 9 9 9m45-18 9 9-9 9m-17-23-9 29" fill="none" stroke="#587566" stroke-width="3"/>
+    <circle cx="674" cy="85" r="6" fill="#f3c76e" stroke="none"/>
+    <path d="m616 117 21-24 13 14 10-9 22 19z" fill="#587566" stroke="none"/>
+  </g>
+  <g fill="#203c30" font-family="sans-serif" font-size="24" font-weight="bold" text-anchor="middle">
+    <text x="124" y="178">EPUB</text>
+    <text x="331" y="178">ZIP</text>
+    <text x="525" y="178">HTML</text>
+    <text x="587" y="178">+</text>
+    <text x="654" y="178">IMG</text>
+  </g>
+</svg>

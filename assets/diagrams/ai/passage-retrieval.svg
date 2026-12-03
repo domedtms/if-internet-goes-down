@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="254" viewBox="0 0 780 254" role="img" aria-labelledby="title desc">
+  <title id="title">Passage retrieval · A / B / C</title>
+  <desc id="desc">Three source passages have different illustrative vectors. A question ranks passage B first. The answer retains the label B so the reader can check the original text.</desc>
+  <rect width="780" height="254" rx="14" fill="#edf3ee"/>
+  <g fill="#fffdf7" stroke="#799589" stroke-width="2">
+    <rect x="28" y="24" width="226" height="54" rx="8"/>
+    <rect x="28" y="100" width="226" height="54" rx="8" fill="#fbe7b4" stroke="#76502e" stroke-width="3"/>
+    <rect x="28" y="176" width="226" height="54" rx="8"/>
+  </g>
+  <g fill="#203c30" font-family="sans-serif" font-weight="bold" font-size="29" text-anchor="middle">
+    <text x="54" y="61">A</text><text x="54" y="137">B</text><text x="54" y="213">C</text>
+  </g>
+  <g fill="none" stroke="#577264" stroke-width="5" stroke-linecap="round">
+    <path d="M88 43h70m-70 14h42 M88 119h65m-65 14h53 M88 195h41m-41 14h70"/>
+  </g>
+  <g fill="#365e49">
+    <path d="M184 63V43h10v20zm15 0V37h10v26zm15 0V51h10v12z"/>
+    <path d="M184 139v-10h10v10zm15 0v-19h10v19zm15 0v-31h10v31z"/>
+    <path d="M184 215v-31h10v31zm15 0v-12h10v12zm15 0v-20h10v20z"/>
+  </g>
+  <path d="M255 127h209" fill="none" stroke="#76502e" stroke-width="5"/>
+  <path d="m457 117 17 10-17 10z" fill="#76502e"/>
+  <circle cx="358" cy="61" r="26" fill="#fffdf7" stroke="#365e49" stroke-width="3"/>
+  <text x="358" y="72" text-anchor="middle" fill="#203c30" font-family="sans-serif" font-weight="bold" font-size="32">?</text>
+  <path d="M358 89v24" stroke="#365e49" stroke-width="3"/>
+  <path d="m351 109 7 11 7-11" fill="#365e49"/>
+  <path d="M484 82h255v89H535l-26 20v-20h-25z" fill="#fffdf7" stroke="#365e49" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M505 109h119m-119 18h91m-91 18h107" stroke="#577264" stroke-width="5" stroke-linecap="round"/>
+  <rect x="641" y="101" width="79" height="52" rx="8" fill="#fbe7b4" stroke="#76502e" stroke-width="2"/>
+  <text x="680" y="138" text-anchor="middle" fill="#50351c" font-family="monospace" font-size="30" font-weight="bold">[B]</text>
+</svg>

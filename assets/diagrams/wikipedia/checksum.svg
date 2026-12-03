@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="195" viewBox="0 0 780 195" role="img" aria-labelledby="title desc">
+  <title id="title">SHA-256 · Kiwix / ZIM</title>
+  <desc id="desc">Illustrative comparison of the SHA-256 value published by Kiwix with the value calculated from the local file.</desc>
+  <rect width="780" height="195" rx="12" fill="#edf3ee"/>
+  <g stroke="#30483d" stroke-width="2.5" fill="#fffdf7">
+    <circle cx="221" cy="45" r="22"/>
+    <path d="M201 38h40m-40 14h40m-20-29c-14 14-14 30 0 44 14-14 14-30 0-44z" fill="none"/>
+    <path d="M543 24h24l12 12v30h-36zm23 0v13h13"/>
+  </g>
+  <g fill="#203c30" font-family="sans-serif" font-size="21" text-anchor="middle">
+    <text x="221" y="98">Kiwix · .zim.sha256</text>
+    <text x="560" y="98">.zim</text>
+  </g>
+  <g fill="none" stroke="#587566" stroke-width="2.5">
+    <path d="M221 108v18m-5-6 5 6 5-6m334-12v18m-5-6 5 6 5-6"/>
+    <rect x="131" y="132" width="180" height="42" rx="5"/>
+    <rect x="470" y="132" width="180" height="42" rx="5"/>
+    <path d="M311 153h48m63 0h48" stroke-dasharray="4 5"/>
+  </g>
+  <g fill="#203c30" font-family="monospace" font-size="23" text-anchor="middle">
+    <text x="221" y="161">SHA-256</text>
+    <text x="560" y="161">SHA-256</text>
+    <text x="390" y="161">=?</text>
+  </g>
+</svg>

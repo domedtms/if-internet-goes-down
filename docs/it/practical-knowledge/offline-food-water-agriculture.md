@@ -1,0 +1,29 @@
+# Preparare una cartella per la cucina e l’orto
+
+[Pagina del progetto](../../../translations/README.it.md) · [English](../../en/practical-knowledge/offline-food-water-agriculture.md)
+
+Una scuola con un orto didattico usa la stessa cucina anche per il doposcuola. A chi prepara i pasti serve un manuale di igiene, all’insegnante un riferimento per progettare l’orto. Per l’acqua, invece, conta quale rete serve l’edificio. Organizza i documenti intorno a queste tre domande. Chi apre la cartella deve capire subito quali informazioni valgono solo per quel luogo.
+
+## Riconoscere il manuale completo dell’OMS
+
+La scheda di *Five keys to safer food manual* riporta **15 maggio 2006** e ISBN **9789241594639** per l’originale inglese, scaricabile con **Download**. La traduzione autorizzata, *Cinque punti chiave per alimenti più sicuri*, è a cura dell’ASL TO5–CeIRSA e ha un altro ISBN, **9788890469909**. Metti lingua e ISBN nel nome del file. Esiste anche un poster di una sola pagina con un titolo simile. Apri il PDF e cerca il glossario per riconoscere il manuale. Se un vecchio indirizzo IRIS apre soltanto il catalogo, usa i collegamenti ai file. [Scheda OMS](https://www.who.int/publications/i/item/9789241594639) · [Manuale inglese](https://iris.who.int/server/api/core/bitstreams/dadab0b0-98e4-41a3-b432-e984d79f15a3/content) · [Manuale italiano](https://iris.who.int/server/api/core/bitstreams/6bf4bfc3-4612-4bc8-9c21-e6b5c9021836/content)
+
+Per una raccolta bilingue, annota **Glossario** nella scheda italiana e **Glossary** in quella inglese. Cerca il termine nel lettore PDF locale e scorri i risultati oltre il primo richiamo nell’introduzione, fino al glossario vero e proprio. Conserva crediti e pagina dei diritti. L’edizione italiana riserva i diritti e rinvia all’OMS per le richieste di riproduzione e traduzione. Per una bibliografia condividi i collegamenti ufficiali. Per le regole oggi applicabili alla mensa verifica con l’autorità sanitaria locale.
+
+## Risalire all’acquedotto che serve l’edificio
+
+Prendi il nome del gestore dalla bolletta e cerca sul suo sito la pagina sulla qualità dell’acqua. Salva il rapporto relativo alla zona di fornitura e al periodo corretto. Annota a fianco il recapito del gestore per le segnalazioni, il canale del Comune per gli avvisi e la data della verifica. Per i Comuni serviti dal Gruppo CAP, apri *Etichetta dell’acqua* e seleziona l’indirizzo o un punto sulla mappa. Conserva zona e periodo indicati insieme alla copia. Per eventuali restrizioni in vigore consulta gli avvisi del Comune. Negli Stati Uniti, per un acquedotto che serve stabilmente una comunità, il documento annuale si chiama **Consumer Confidence Report**. L’EPA indica come cercarlo o richiederlo al gestore. [Etichetta dell’acqua del Gruppo CAP](https://www.gruppocap.it/it/cosa-facciamo/qualita-acqua/etichetta) · [Guida EPA al rapporto annuale](https://www.epa.gov/ccr/ccr-information-consumers)
+
+Etichetta il file come **rapporto storico**. Un’analisi riferita a un periodo passato non permette di stabilire se un’interruzione abbia compromesso oggi la fornitura. In caso di problemi segui gli avvisi aggiornati del gestore e delle autorità sanitarie. Scrivi i relativi recapiti anche su carta.
+
+## Affiancare al manuale FAO un riferimento per il territorio
+
+Scarica *Setting up and running a school garden*, manuale FAO in inglese del **2005** per insegnanti, genitori e comunità, ISBN **92-5-105408-8**. Nell’indice HTML individua la parte 5, **What does our garden need?** Apri il PDF completo, raggiungi la stessa parte sfogliandolo e aggiungi un segnalibro. In alcune pagine il testo copiato appare come una sequenza di simboli. In quel caso annota nel tuo indice il numero mostrato dal lettore. L’avviso dell’edizione consente la riproduzione per scopi didattici o altri usi non commerciali con citazione completa della fonte. Per la riproduzione commerciale serve il permesso scritto. [Indice e diritti FAO](https://www.fao.org/4/a0218e/a0218e00.htm) · [PDF integrale](https://www.fao.org/4/a0218e/a0218e.pdf)
+
+Un esempio di quanto conti il territorio è *Vegetable Gardening in Oregon* del servizio di assistenza tecnica dell’Oregon State University (EC 871, revisione di marzo 2023, in inglese). La tabella 1 distingue quattro zone di coltivazione nello stesso Stato americano. Per un orto in Oregon scegli **Print-friendly version** e salva il PDF dell’università. Cerca **Astoria** e leggi le intestazioni per individuare la colonna pertinente. Conserva l’avviso © 2023 Oregon State University, i crediti e l’indirizzo della pubblicazione. Per un orto in Italia cerca la guida del servizio di assistenza agricola regionale. Prima di scegliere un calendario verifica altitudine, clima e vincoli locali sull’uso dell’acqua. [Catalogo OSU Extension](https://extension.oregonstate.edu/catalog/pub/ec-871-vegetable-gardening-oregon) · [PDF per la stampa](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC871.pdf)
+
+## Ritrovare i documenti nel backup
+
+Trasferisci file e schede su un secondo dispositivo. A rete scollegata, ritrova il glossario nella lingua che ti occorre, la zona e l’anno del rapporto sull’acqua e la parte 5 del manuale FAO. Se hai salvato la tabella dell’Oregon, verifica che tutte le intestazioni delle zone siano leggibili. Torna alle pagine degli enti quando il gestore pubblica un rapporto, cambia la stagione di coltivazione o la scuola riesamina le indicazioni per la mensa.
+
+*Verifica del 2 dicembre 2026. Sono stati scaricati i due manuali OMS e il PDF FAO e ritrovati in locale i due glossari. Alcune pagine FAO non consentivano un’estrazione attendibile del testo. Nel PDF dell’Oregon sono stati verificati la revisione e le quattro colonne regionali. Gestore e periodo di riferimento vanno controllati per il proprio edificio.*

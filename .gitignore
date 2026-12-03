@@ -1,0 +1,75 @@
+# Operating systems
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local research data
+/downloads/
+/archives/
+/datasets/
+/models/
+/backups/
+/private/
+/tmp/
+/.local/
+
+# Offline knowledge archives
+*.zim
+*.zim.part
+
+# AI model weights
+*.gguf
+*.safetensors
+*.onnx
+
+# Disk images and geographic datasets
+*.iso
+*.img
+*.pbf
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Build outputs
+/dist/
+/build/
+/coverage/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.part
+*.crdownload

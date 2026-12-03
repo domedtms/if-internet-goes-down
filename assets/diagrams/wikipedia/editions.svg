@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="210" viewBox="0 0 780 210" role="img" aria-labelledby="title desc">
+  <title id="title">Wikipedia · mini / nopic / maxi</title>
+  <desc id="desc">Illustrative comparison of article length and image coverage in three Wikipedia editions.</desc>
+  <rect width="780" height="210" rx="12" fill="#edf3ee"/>
+  <path d="M260 23v164m260-164v164" stroke="#b3c9b9"/>
+  <!-- The identical opening lines identify the same article in all three editions. -->
+  <g stroke="#30483d" stroke-width="2" fill="#fffdf7">
+    <rect x="76" y="22" width="108" height="124" rx="4"/>
+    <rect x="336" y="22" width="108" height="124" rx="4"/>
+    <rect x="596" y="22" width="108" height="124" rx="4"/>
+  </g>
+  <path d="M89 40h45m215 0h45m215 0h45" stroke="#223b30" stroke-width="7"/>
+  <g stroke="#587566" stroke-width="4">
+    <path d="M89 58h81m-81 9h67m193-9h81m-81 9h67m193-9h81m-81 9h67"/>
+    <path d="M349 84h81m-81 9h72m-72 9h79m-79 14h81m-81 9h62"/>
+    <path d="M609 119h81m-81 9h62"/>
+  </g>
+  <rect x="609" y="79" width="81" height="30" rx="2" fill="#c6dccb"/>
+  <circle cx="676" cy="87" r="4" fill="#f3c76e"/>
+  <path d="m611 107 21-19 15 13 10-9 19 15z" fill="#517361"/>
+  <g font-family="monospace" font-size="24" font-weight="bold" fill="#203c30" text-anchor="middle">
+    <text x="130" y="185">mini</text>
+    <text x="390" y="185">nopic</text>
+    <text x="650" y="185">maxi</text>
+  </g>
+</svg>

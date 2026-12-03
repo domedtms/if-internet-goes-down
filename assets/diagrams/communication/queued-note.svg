@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="340" viewBox="0 0 780 340" role="img" aria-labelledby="title desc">
+  <title id="title">A → B · B → A</title>
+  <desc id="desc">Read downwards. A holds the first note while disconnected from B. After reconnection A sends the note to B. B writes a separate reply that reaches A.</desc>
+  <rect x="1" y="1" width="778" height="338" rx="18" fill="#ecf2ee"/>
+  <rect x="32" y="77" width="716" height="238" rx="14" fill="#fffdf7"/>
+  <g stroke="#799589" stroke-width="3" stroke-dasharray="6 6">
+    <path d="M134 72v228m512-228v228"/>
+  </g>
+  <g fill="#173a32" font-family="sans-serif" font-weight="bold" font-size="33" text-anchor="middle">
+    <text x="134" y="54">A</text><text x="646" y="54">B</text>
+  </g>
+  <g fill="none" stroke="#235246" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M113 100h42v29h-26l-12 9v-9h-4z" fill="#d2e6d9"/>
+    <path d="M155 192h472m-14-12 16 12-16 12"/>
+    <path d="M113 174h42v29h-26l-12 9v-9h-4z" fill="#d2e6d9"/>
+    <circle cx="646" cy="192" r="8" fill="#235246"/>
+  </g>
+  <g fill="none" stroke="#83513d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M180 116h177m66 0h204" stroke-dasharray="7 11"/>
+    <path d="m380 123 15-17m-3 17 15-17"/>
+    <path d="M625 265H153m12-12-15 12 15 12"/>
+    <path d="M625 248h42v29h-5v9l-12-9h-25z" fill="#f3dfc5"/>
+    <circle cx="134" cy="265" r="8" fill="#83513d"/>
+  </g>
+</svg>
