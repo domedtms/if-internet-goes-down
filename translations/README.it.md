@@ -93,4 +93,10 @@ Prima di affidarti a un kit, chiudi l’applicazione, scollega Internet e apri u
 
 ## Sostieni il progetto
 
-L’obiettivo è rendere le guide liberamente consultabili da tutti. Un sostegno economico volontario aiuterebbe a curarne la manutenzione, sostituire i link interrotti, rivedere le traduzioni e realizzare diagrammi e nuove guide. Segnalazioni e contributi sono benvenuti. Per [segnalare un problema o proporre una correzione](https://github.com/domedtms/if-internet-goes-down/issues), indica il titolo della guida e il passaggio interessato. Se il problema riguarda un programma, aggiungi la versione che hai usato.
+L’obiettivo è rendere le guide liberamente consultabili da tutti. Un sostegno economico volontario aiuterebbe a curarne la manutenzione, sostituire i link interrotti, rivedere le traduzioni e realizzare diagrammi e nuove guide. Segnalazioni e contributi sono benvenuti. Per [segnalare un errore nella documentazione o proporre una correzione](https://github.com/domedtms/if-internet-goes-down/issues), indica il titolo della guida e il passaggio interessato. Se il problema riguarda un programma, aggiungi la versione che hai usato.
+
+## Licenze e governance
+
+La proposta prevede la licenza [MIT](../LICENSE) per il codice originale e la [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) per le guide e i diagrammi tecnici originali. I diritti sul nome e sugli elementi grafici del marchio sono riservati. Ai materiali di terzi si applicano le rispettive condizioni. La [guida all’ambito delle licenze e all’attribuzione](../LICENSES/README.md) indica come citare i materiali e riporta lo stato di approvazione.
+
+[Come contribuire](../CONTRIBUTING.md) · [Codice di condotta](../CODE_OF_CONDUCT.md) · [Segnalare un problema di sicurezza](../SECURITY.md)
