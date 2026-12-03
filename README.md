@@ -93,4 +93,10 @@ Before relying on a kit, close the application, disconnect from the internet and
 
 ## Support the project
 
-The goal is to make these guides freely available to everyone. Voluntary funding would help maintain them, replace broken links, revise translations and create diagrams and new guides. Feedback and contributions are welcome. To [report a problem or suggest a correction](https://github.com/domedtms/if-internet-goes-down/issues), include the guide title and the passage you tried. For a software issue, include the version you used.
+The goal is to make these guides freely available to everyone. Voluntary funding would help maintain them, replace broken links, revise translations and create diagrams and new guides. Feedback and contributions are welcome. To [report a documentation error or suggest a correction](https://github.com/domedtms/if-internet-goes-down/issues), include the guide title and the passage you tried. For a software issue, include the version you used.
+
+## Licensing and governance
+
+The proposed licenses cover original code under [MIT](LICENSE) and original guides and technical diagrams under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The project name and brand assets are reserved. Third-party material keeps its own terms. See the [scope and attribution guide](LICENSES/README.md) for examples and approval status.
+
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Reporting a security concern](SECURITY.md)
