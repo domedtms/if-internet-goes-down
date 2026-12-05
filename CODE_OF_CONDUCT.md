@@ -8,4 +8,4 @@ Harassment, threats, discrimination, repeated unwanted contact and sharing someo
 
 For abuse on GitHub, including conduct involving a maintainer, you can report the account or content to GitHub Support through its [abuse reporting process](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam). GitHub handles those reports under its own policies.
 
-A private contact for concerns specific to this project is pending confirmation. Keep names, screenshots and other sensitive details out of issues and pull requests.
+For a project conduct concern, you can email [domeditommaso2004@gmail.com](mailto:domeditommaso2004@gmail.com). The project maintainer reads this mailbox. The project currently lists no independent reviewer for concerns about the maintainer. Keep names, screenshots and other sensitive details out of issues and pull requests.

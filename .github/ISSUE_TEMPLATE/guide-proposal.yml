@@ -1,0 +1,21 @@
+name: Guide proposal / Proposta guida
+description: Suggest an offline task that the existing guides do not cover.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        English or Italian is welcome. Keep personal data and credentials out of issues.
+        For sensitive findings, follow the [security policy](https://github.com/domedtms/if-internet-goes-down/security/policy).
+        Puoi scrivere in italiano. Per problemi di sicurezza consulta la policy prima di condividere dettagli.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should readers be able to do offline? / Quale attività vuoi svolgere offline?
+      description: Say who needs the guide and what they should be able to do without a connection.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources and offline check / Fonti e prova offline
+      description: If available, link an upstream source and suggest a way to check the result with fictional data.

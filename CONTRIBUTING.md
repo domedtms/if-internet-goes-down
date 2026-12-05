@@ -11,6 +11,6 @@ Corrections are welcome in English or Italian. For a broken link or an unclear s
 
 ## Rights and review
 
-Under the [proposed licensing policy](LICENSES/README.md), contributors keep their rights and offer original code under MIT and original prose, translations and technical diagrams under CC BY 4.0. Submit only material you can offer on those terms. Identify third-party items and their separate permissions before review. Discuss brand changes separately. Maintainers may request evidence, ask for a revision or decline a change.
+Contributors retain their rights. By submitting original work, you license it under the [terms for that material](LICENSES/README.md). MIT applies to original runnable code and configuration examples. CC BY 4.0 applies to original documentation, translations, governance prose and technical diagrams. Identify third-party items and their separate permissions before review. Discuss brand changes separately. Maintainers may request evidence, ask for a revision or decline a change.
 
 **In italiano.** Puoi aprire una segnalazione o una pull request in italiano. Indica guida, passaggio, fonte e versione. Specifica se hai consultato la fonte, usato dati fittizi o provato la procedura su un dispositivo reale. Se serve aiuto con la versione inglese, indica il passaggio da tradurre.

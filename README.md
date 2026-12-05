@@ -97,6 +97,6 @@ The goal is to make these guides freely available to everyone. Voluntary funding
 
 ## Licensing and governance
 
-The proposed licenses cover original code under [MIT](LICENSE) and original guides and technical diagrams under [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The project name and brand assets are reserved. Third-party material keeps its own terms. See the [scope and attribution guide](LICENSES/README.md) for examples and approval status.
+The [MIT License](LICENSE) covers original runnable code and configuration examples. [CC BY 4.0](LICENSES/CC-BY-4.0.txt) covers original guides, README and governance prose, and technical diagrams. Third-party terms still apply. See the [scope and attribution guide](LICENSES/README.md) for credit requirements and brand exclusions.
 
 [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Reporting a security concern](SECURITY.md)

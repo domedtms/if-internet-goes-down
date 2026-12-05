@@ -1,0 +1,23 @@
+name: Documentation correction / Correzione
+description: Report a broken link, unclear step or translation error in a guide.
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        English or Italian is welcome. Keep personal data and credentials out of issues.
+        For sensitive findings, follow the [security policy](https://github.com/domedtms/if-internet-goes-down/security/policy).
+        Puoi scrivere in italiano. Per problemi di sicurezza consulta la policy prima di condividere dettagli.
+  - type: input
+    id: passage
+    attributes:
+      label: Guide and passage / Guida e passaggio
+      description: Give the guide link or title, language and section.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs correcting? / Cosa va corretto?
+      description: Describe what you found and the expected result. Include the source or version if relevant.
+    validations:
+      required: true

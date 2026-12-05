@@ -97,6 +97,6 @@ L’obiettivo è rendere le guide liberamente consultabili da tutti. Un sostegno
 
 ## Licenze e governance
 
-La proposta prevede la licenza [MIT](../LICENSE) per il codice originale e la [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) per le guide e i diagrammi tecnici originali. I diritti sul nome e sugli elementi grafici del marchio sono riservati. Ai materiali di terzi si applicano le rispettive condizioni. La [guida all’ambito delle licenze e all’attribuzione](../LICENSES/README.md) indica come citare i materiali e riporta lo stato di approvazione.
+La licenza [MIT](../LICENSE) copre il codice eseguibile e gli esempi di configurazione originali. La [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) copre i testi originali delle guide, dei README e delle policy del progetto, oltre ai diagrammi tecnici originali. Ai materiali di terzi si applicano le rispettive condizioni. La [guida alle licenze e all’attribuzione](../LICENSES/README.md) spiega come citare i materiali e quali elementi del marchio sono esclusi.
 
 [Come contribuire](../CONTRIBUTING.md) · [Codice di condotta](../CODE_OF_CONDUCT.md) · [Segnalare un problema di sicurezza](../SECURITY.md)
