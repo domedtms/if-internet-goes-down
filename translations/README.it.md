@@ -93,7 +93,9 @@ Prima di affidarti a un kit, chiudi l’applicazione, scollega Internet e apri u
 
 ## Sostieni il progetto
 
-L’obiettivo è rendere le guide liberamente consultabili da tutti. Un sostegno economico volontario aiuterebbe a curarne la manutenzione, sostituire i link interrotti, rivedere le traduzioni e realizzare diagrammi e nuove guide. Segnalazioni e contributi sono benvenuti. Per [segnalare un errore nella documentazione o proporre una correzione](https://github.com/domedtms/if-internet-goes-down/issues), indica il titolo della guida e il passaggio interessato. Se il problema riguarda un programma, aggiungi la versione che hai usato.
+Tutte le risorse del progetto sono liberamente accessibili. Se le trovi utili, puoi sostenere la manutenzione delle guide, delle traduzioni e dei diagrammi attraverso [GitHub Sponsors](https://github.com/sponsors/domedtms). I contributi sono interamente volontari e non danno diritto a contenuti esclusivi, servizi o influenza sulle decisioni editoriali.
+
+Segnalazioni e contributi sono benvenuti. Per [segnalare un errore nella documentazione o proporre una correzione](https://github.com/domedtms/if-internet-goes-down/issues), indica il titolo della guida e il passaggio interessato. Se il problema riguarda un programma, aggiungi la versione che hai usato.
 
 ## Licenze e governance
 
