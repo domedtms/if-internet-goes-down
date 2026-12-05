@@ -93,7 +93,9 @@ Before relying on a kit, close the application, disconnect from the internet and
 
 ## Support the project
 
-The goal is to make these guides freely available to everyone. Voluntary funding would help maintain them, replace broken links, revise translations and create diagrams and new guides. Feedback and contributions are welcome. To [report a documentation error or suggest a correction](https://github.com/domedtms/if-internet-goes-down/issues), include the guide title and the passage you tried. For a software issue, include the version you used.
+All project resources are freely accessible. If you find them useful, you can help maintain the guides, translations and diagrams through [GitHub Sponsors](https://github.com/sponsors/domedtms). Contributions are entirely voluntary and do not grant exclusive content, services or influence over editorial decisions.
+
+Feedback and contributions are welcome. To [report a documentation error or suggest a correction](https://github.com/domedtms/if-internet-goes-down/issues), include the guide title and the passage you tried. For a software issue, include the version you used.
 
 ## Licensing and governance
 
